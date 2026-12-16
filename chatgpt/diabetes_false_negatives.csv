@@ -1,0 +1,26 @@
+pregnancies,glucose,blood_pressure,skin_thickness,insulin,bmi,diabetes_pedigree_function,age,Original row index,Model,Actual outcome,Predicted outcome
+7.0,,64.0,,,27.4,0.732,34.0,630,Random Forest - Tuned,1,0
+3.0,121.0,52.0,,,36.0,0.127,25.0,678,Random Forest - Tuned,1,0
+7.0,107.0,74.0,,,29.6,0.254,31.0,17,Random Forest - Tuned,1,0
+0.0,113.0,76.0,,,33.3,0.278,23.0,124,Random Forest - Tuned,1,0
+4.0,123.0,62.0,,,32.0,0.226,35.0,264,Random Forest - Tuned,1,0
+7.0,106.0,60.0,24.0,,26.5,0.296,29.0,276,Random Forest - Tuned,1,0
+4.0,,,,,32.9,0.302,23.0,535,Random Forest - Tuned,1,0
+3.0,,64.0,29.0,115.0,26.4,0.219,28.0,419,Random Forest - Tuned,1,0
+6.0,119.0,50.0,22.0,176.0,27.1,1.318,33.0,243,Random Forest - Tuned,1,0
+,124.0,72.0,,,27.6,0.368,29.0,366,Random Forest - Tuned,1,0
+3.0,78.0,50.0,32.0,88.0,31.0,0.248,26.0,6,Random Forest - Tuned,1,0
+4.0,109.0,64.0,44.0,99.0,34.8,0.905,26.0,198,Random Forest - Tuned,1,0
+2.0,90.0,68.0,42.0,,38.2,0.503,27.0,38,Random Forest - Tuned,1,0
+3.0,121.0,52.0,,,36.0,0.127,25.0,678,XGBoost - Tuned,1,0
+7.0,107.0,74.0,,,29.6,0.254,31.0,17,XGBoost - Tuned,1,0
+0.0,113.0,76.0,,,33.3,0.278,23.0,124,XGBoost - Tuned,1,0
+7.0,106.0,60.0,24.0,,26.5,0.296,29.0,276,XGBoost - Tuned,1,0
+4.0,,,,,32.9,0.302,23.0,535,XGBoost - Tuned,1,0
+3.0,,64.0,29.0,115.0,26.4,0.219,28.0,419,XGBoost - Tuned,1,0
+6.0,119.0,50.0,22.0,176.0,27.1,1.318,33.0,243,XGBoost - Tuned,1,0
+4.0,148.0,60.0,27.0,318.0,30.9,0.15,29.0,199,XGBoost - Tuned,1,0
+,124.0,72.0,,,27.6,0.368,29.0,366,XGBoost - Tuned,1,0
+3.0,78.0,50.0,32.0,88.0,31.0,0.248,26.0,6,XGBoost - Tuned,1,0
+4.0,109.0,64.0,44.0,99.0,34.8,0.905,26.0,198,XGBoost - Tuned,1,0
+2.0,90.0,68.0,42.0,,38.2,0.503,27.0,38,XGBoost - Tuned,1,0

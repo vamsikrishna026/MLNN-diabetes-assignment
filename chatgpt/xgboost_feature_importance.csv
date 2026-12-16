@@ -1,0 +1,9 @@
+Feature,Importance
+glucose,0.28692997
+bmi,0.15539972
+age,0.12986852
+insulin,0.121173665
+skin_thickness,0.08977443
+diabetes_pedigree_function,0.07908768
+pregnancies,0.07336506
+blood_pressure,0.064400904
